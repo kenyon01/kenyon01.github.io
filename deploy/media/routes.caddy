@@ -26,7 +26,7 @@ handle_path /robot-media/reports/* {
         header X-Content-Type-Options nosniff
         header Referrer-Policy no-referrer
         header Cache-Control "public, max-age=31536000, immutable"
-        header Content-Security-Policy "sandbox allow-scripts allow-downloads allow-modals; default-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors https://kenyon01.github.io http://43.134.239.33"
+        header Content-Security-Policy "sandbox allow-scripts allow-downloads allow-modals; default-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors https://kenyon01.github.io https://www.dage.life http://43.134.239.33"
         file_server
     }
     respond 404
