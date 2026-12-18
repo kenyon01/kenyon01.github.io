@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Markdown 写作 · Qingyan</title>
+<link rel="stylesheet" href="/write/dist/editor.css">
+<link rel="stylesheet" href="/write/dist/katex.min.css">
+<link rel="stylesheet" href="/write/studio.css">
+</head>
+<body>
+<header>
+<strong>Q<span>.</span> 写作</strong>
+<select id="outline" aria-label="跳转到标题"><option>大纲</option></select>
+<div id="modes"><button data-mode="edit">源码</button><button data-mode="both">分栏</button><button data-mode="read">预览</button></div>
+<button id="theme" title="切换明暗" aria-label="切换明暗">◐</button>
+<button id="finish">复制并去后台</button>
+</header>
+<nav aria-label="Markdown 工具栏"></nav>
+<main><section id="source"></section><article></article></main>
+<footer><span id="count"></span><span role="status"></span><button id="reset">清空本机草稿</button></footer>
+<input hidden type="file" accept=".md,.markdown,.txt">
+<script type="module" src="/write/dist/editor.js"></script>
+</body></html>

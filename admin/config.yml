@@ -142,7 +142,7 @@ collections:
         # The article itself remains an ordinary editable post.
         name: body
         widget: richtext
-        hint: 支持 Markdown、代码块、链接和图片。
+        hint: 切换到源码模式可打开高级 Markdown 编辑器。插入本机图片请使用富文本工具栏。写回正文后请保存文章。
       - label: HTML 实验报告链接
         name: html_report_url
         widget: string

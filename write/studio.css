@@ -1,0 +1,30 @@
+*{box-sizing:border-box}
+body{--bg:#fff;--ink:#202e3d;--sub:#617285;--line:#dce3e9;--panel:#f4f7fa;--accent:#007565;margin:0;display:grid;grid-template-rows:auto auto 1fr auto;height:100dvh;color:var(--ink);background:var(--bg);font:14px system-ui,sans-serif}
+body.dark{color-scheme:dark;--bg:#171e28;--ink:#e2eaf1;--sub:#a6b7ca;--line:#364452;--panel:#212b37;--accent:#64daca}
+header,nav,footer,#modes{display:flex;align-items:center;gap:5px}
+header,nav,footer{padding:8px 16px;border-bottom:1px solid var(--line)}
+header{flex-wrap:wrap;gap:12px}
+strong span,article a{color:var(--accent)}
+header strong{font-size:18px}
+button,select{cursor:pointer;border:none;background:transparent;padding:7px 10px;border-radius:6px;color:inherit;font:inherit;white-space:nowrap}
+select{max-width:22vw;background:var(--panel)}
+#modes{margin-left:auto;background:var(--panel);padding:3px;border-radius:8px}
+button:hover,button[aria-pressed=true]{background:var(--line)}
+#finish{background:#007565;color:white}
+nav{overflow:auto;background:var(--panel);scrollbar-width:thin}
+main{display:flex;min-height:0;min-width:0}
+body{grid-template-columns:minmax(0,1fr)}
+section,article{flex:1;min-width:0;overflow:auto}
+.cm-editor{height:100%;font-size:15px}
+.cm-editor .cm-scroller{line-height:1.75}
+.cm-content{padding:24px 12px 50vh}
+article{border-left:1px solid var(--line);padding:12px clamp(16px,3vw,60px) 45vh;line-height:1.85;font-size:16px;overflow-wrap:anywhere}
+article img,article svg{max-width:100%}
+article pre,.katex-display{overflow:auto}
+article pre{padding:16px;border-radius:8px;background:#19212b;color:#eee}
+article :not(pre)>code{background:var(--panel);padding:.15em .3em}
+blockquote{border-left:3px solid var(--accent);padding-left:16px;margin-left:0;color:var(--sub)}
+table{border-collapse:collapse}td,th{border:1px solid var(--line);padding:6px 12px}
+th{background:var(--panel)}
+footer{border-top:1px solid var(--line);color:var(--sub);font-size:12px;justify-content:space-between}
+@media(max-width:700px){header,nav,footer{padding:5px 8px;gap:2px}button,select{padding:6px;font-size:13px}header strong{display:none}select{max-width:15vw}main{flex-direction:column}article{border-top:1px solid var(--line)}}

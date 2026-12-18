@@ -63,6 +63,12 @@ visibility: private
 
 访问 [`/admin/`](https://kenyon01.github.io/admin/)，使用 GitHub 登录，即可在线新建、编辑和发布文章。
 
+在正文工具栏点 Markdown，再点「打开高级 Markdown 编辑器」。写回正文（Ctrl+S）后，仍需在后台保存文章。本机图片用原有富文本工具上传。公式和图表使用语言为 `math` 和 `mermaid` 的围栏代码块。预览禁用原始 HTML，发布以 Jekyll 渲染为准。
+
+也可先在 [独立写作页](https://www.dage.life/write/) 起草。每个浏览器、每个域名共用一份本机草稿，避免多标签同时编辑。在共享电脑上用完请清空。点「复制并去后台」后登录，粘贴到正文的 Markdown 模式。腾讯云站点仍需部署对应的 Tencent mirror 构建。
+
+编辑器源码在 `cms-customization/studio`，在仓库根目录执行 `rtk proxy npm ci --prefix cms-customization/studio` 和 `rtk proxy node cms-customization/studio/build.mjs` 生成 `write/dist`。
+
 1. 新建文章默认“未上架 · 私有”，点击保存后保存在私有仓库。
 2. 在文章列表点击“编辑”继续完善，保存不会改变上架状态。
 3. 私有文章上架后，在后台列表点“阅读”。其他人无法通过公开网站或公开仓库访问。

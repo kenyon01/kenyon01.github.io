@@ -1,6 +1,10 @@
 ---
 layout: reader
 ---
+{% if content contains 'language-math' or content contains 'language-mermaid' %}
+<link rel="stylesheet" href="/write/dist/katex.min.css">
+<script type="module" src="/write/dist/technical.js"></script>
+{% endif %}
 <div class="reading-progress" data-reading-progress aria-hidden="true" hidden><span></span></div>
 <article class="post" data-article>
   <header class="post-header">
