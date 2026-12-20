@@ -1,0 +1,41 @@
+route {
+    @ownerApi path /write/api/* /read/api/*
+    handle @ownerApi {
+        request_body {
+            max_size 1MB
+        }
+        reverse_proxy 127.0.0.1:18139
+    }
+    @reading path /read /read/ /read/index.html
+    handle @reading {
+        header Cache-Control "no-store"
+        header Referrer-Policy "no-referrer"
+        header X-Robots-Tag "noindex, noarchive"
+        header Content-Security-Policy "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob:; font-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; form-action 'none'; base-uri 'none'"
+        root * /opt/blog-writer/public
+        rewrite * /reader.html
+        file_server
+    }
+    @writerEntry path /write /write/ /write/index.html
+    handle @writerEntry {
+        header Cache-Control "no-store"
+        header Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob:; font-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; form-action 'none'; object-src 'none'; base-uri 'none'"
+        root * /opt/blog-writer/public
+        rewrite * /studio.html
+        file_server
+    }
+    @writerFiles path /write/owner.css /write/owner.js /write/preview.js /write/dist/editor.js /read/reader.css /read/reader.js
+    handle @writerFiles {
+        root * /opt/blog-writer/public
+        header Cache-Control "no-cache"
+        file_server
+    }
+    @writerAssets path /write/dist/* /write/studio.css /press/proof.html /press/issue.css /press/folio.css /press/serif/* /press/precision.svg /press/motion.svg /press/grain.svg /assets/css/knowledge.css /assets/css/main.css
+    handle @writerAssets {
+        root * /opt/robot-learning/current
+        header X-Content-Type-Options nosniff
+        header Content-Security-Policy "default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob:; font-src 'self' data:; frame-ancestors 'self'; base-uri 'none'"
+        file_server
+    }
+    redir https://www.nlearn.net{uri} permanent
+}

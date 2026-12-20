@@ -1,0 +1,7 @@
+@oldBlogWriter path /write /write/ /write/index.html
+handle @oldBlogWriter {
+    header Cache-Control "no-store"
+    root * /opt/blog-writer/public
+    rewrite * /legacy.html
+    file_server
+}

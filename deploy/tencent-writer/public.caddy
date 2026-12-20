@@ -1,0 +1,16 @@
+@ownerAdmin path /admin /admin/*
+redir @ownerAdmin https://kenyon01.github.io{uri} 302
+@writerPath path /write /write/ /write/index.html
+handle @writerPath {
+    header Cache-Control "no-store"
+    root * /opt/blog-writer/public
+    rewrite * /legacy.html
+    file_server
+}
+handle {
+    root * /var/lib/blog-views/current/site
+    header Cache-Control "private, no-store"
+    header X-Content-Type-Options nosniff
+    header Referrer-Policy strict-origin-when-cross-origin
+    file_server
+}

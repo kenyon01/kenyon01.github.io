@@ -1,0 +1,25 @@
+[Unit]
+Description=Owner-only blog writer
+After=network-online.target
+[Service]
+WorkingDirectory=/opt/blog-writer
+Environment=HOME=/root GH_PROMPT_DISABLED=1 GH_NO_UPDATE_NOTIFIER=1
+ExecStart=/usr/bin/python3 -I -B /opt/blog-writer/writer.py
+Restart=on-failure
+ProtectSystem=strict
+ReadWritePaths=/var/lib/blog-views
+ProtectHome=read-only
+ReadOnlyPaths=/root/.config/gh
+PrivateTmp=yes
+NoNewPrivileges=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+CapabilityBoundingSet=
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+UMask=0077
+MemoryMax=384M
+TasksMax=64
+[Install]
+WantedBy=multi-user.target

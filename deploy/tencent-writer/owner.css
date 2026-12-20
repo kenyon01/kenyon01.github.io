@@ -1,0 +1,53 @@
+body {grid-template-rows:auto auto auto minmax(0,1fr) auto auto;--accent:#97371e}
+body.dark {--accent:#ffad8b}
+header {gap:6px}
+#proof-options {background:var(--bg);padding:10px 20px;border-bottom:1px solid var(--line)}
+#proof-options form {display:grid;grid-template-columns:minmax(0,1fr) minmax(125px,14%) minmax(180px,25%);gap:6px 12px}
+#proof-options select,#proof-options input {width:100%;min-width:0;max-width:none}
+input {background:var(--bg);color:inherit;padding:8px 4px;border:0;font:inherit}
+input[name=headline] {font:bold 21px Georgia,"Songti SC",SimSun,serif}
+input[name=deck] {grid-column:1/-1}
+#save {border:1px solid var(--line)}
+#publish,button.primary {background:#983b21;color:#fff;padding:8px 18px}
+#publish:hover,button.primary:hover {background:#76301d}
+button:disabled {opacity:.6;cursor:wait}
+#cloud {grid-row:6;padding:6px 14px;background:var(--panel);font-size:13px;line-height:1.5;text-align:center;color:var(--sub)}
+#cloud.error,dialog [role=alert] {color:var(--accent);font-weight:bold}
+nav {grid-row:3}
+main {grid-row:4}
+footer {grid-row:5}
+main iframe {flex:1;width:100%;min-width:0;min-height:0;border:0}
+main.ready article {display:none}
+.cm-editor {font-size:14px}
+.cm-editor .cm-scroller {line-height:1.6}
+dialog {color:var(--ink);background:var(--bg);border:1px solid var(--line);width:min(460px,94vw);padding:24px;border-radius:8px;line-height:1.75}
+dialog h2 {margin-top:0}
+dialog::backdrop {background:#10192466}
+dialog input {display:block;width:100%;padding:10px;border:1px solid var(--line);margin-top:6px}
+#drafts .close {float:right;font-size:22px}
+#locks .close {float:right;font-size:21px}
+#distribution {width:min(700px,94vw);max-height:86vh;box-sizing:border-box}
+#distribution .close {float:right;font-size:22px}
+#distribution p {font-size:14px;line-height:1.6}
+#distribution .filters,#distribution section {display:flex;align-items:center;gap:12px}
+#distribution .filters input {min-width:0;margin:0;flex:1}
+#distribution .articles {max-height:48vh;overflow:auto;overscroll-behavior:contain}
+#distribution section {border-top:1px solid var(--line);padding:14px 0}
+#distribution section div {flex:1;min-width:0;overflow-wrap:anywhere;line-height:1.5}
+#distribution small {display:block;color:var(--sub);margin-top:4px}
+#distribution section button {border:1px solid var(--line);padding:6px 10px;font-size:13px;white-space:normal}
+#distribution [role=status] {color:var(--accent)}
+#locks select {display:block;width:100%;max-width:none;margin:6px 0}
+#locks label {display:block;margin:10px 0}
+#locks a {font-size:13px;color:var(--accent);margin-left:10px}
+#locks p {font-size:14px}
+#drafts div button {display:block;width:100%;white-space:normal;text-align:left;padding:12px 8px;border-block-start:1px solid var(--line)}
+@media(max-width:750px){
+  #proof-options {padding:4px 10px}
+  #proof-options form {grid-template-columns:2fr 3fr;gap:3px}
+  input[name=headline] {grid-column:1/-1;font-size:17px}
+  #publish,button.primary {padding:6px 10px}
+  #cloud {font-size:12px;padding:4px}
+  header {gap:3px}
+  body {min-height:450px}
+}

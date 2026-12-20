@@ -1,0 +1,13 @@
+--- mirror.py
++++ mirror.py
+@@ -181,6 +181,10 @@
+         site = Path(staging)
+         unpack(archive, site)
+         validate(site)
++        import sys
++        sys.path.insert(0, '/usr/local/lib/blog-mirror/issue')
++        import magazine
++        magazine.apply(site)
+         check(head() == sha, 'newer commit available; retry next cycle')
+         publish(site, sha, previous)
+         pending = STATE/'pending'

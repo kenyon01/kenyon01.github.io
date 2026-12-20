@@ -1,4 +1,9 @@
 .cms-build/
+.deploy-staging/
+deploy/**/owner.sha256
+deploy/**/deepseek.key
+deploy/**/locks.json
+deploy/**/reader.json
 .private-storage/
 .private-secrets/
 __pycache__/

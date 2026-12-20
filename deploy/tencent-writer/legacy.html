@@ -1,0 +1,25 @@
+<!doctype html><html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>写作入口 · 阿岩手记</title>
+<style>body{max-width:540px;padding:32px;margin:12vh auto;background:#f9f6ed;color:#24221e;font:16px/1.9 system-ui}button,a{font:inherit;color:#923619}button{background:#923619;color:white;border:none;padding:8px 16px;cursor:pointer}textarea{width:100%;height:140px;margin:18px 0}</style>
+<h1>阿岩手记 · 写作</h1>
+<div hidden id="legacy"><p>此浏览器里还有旧版编辑器的草稿。可以带入安全写作页继续编辑，原文仍保留在本机。</p>
+<textarea readonly aria-label="原草稿"></textarea><button>带入安全写作页</button></div>
+<p><a href="https://nlearn.net/write/">直接打开新版编辑器 →</a></p>
+<script>
+const origin='https://nlearn.net';
+let body='',meta={},tab;
+try{body=localStorage.getItem('qingyan.studio.v1')||'';meta=JSON.parse(localStorage.getItem('qingyan.studio.proof'))||{}}catch{}
+if(!body && !meta.headline) location.replace(origin+'/write/');
+else{
+ document.querySelector('textarea').value=body;
+ document.querySelector('#legacy').hidden=false;
+ document.querySelector('button').onclick=()=>{tab=window.open(origin+'/write/','_blank')};
+ addEventListener('message',e=>{
+  if(tab && e.source===tab && e.origin===origin && e.data==='writer-ready'){
+   tab.postMessage({action:'import-local',body,headline:meta.headline,deck:meta.deck},origin);
+   tab=null;
+  }
+ });
+}
+</script></html>

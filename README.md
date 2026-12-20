@@ -1,6 +1,6 @@
 # Qingyan — Personal site
 
-阿岩的个人主页与博客，托管于 GitHub Pages。
+阿岩的个人主页与博客，主站位于 [腾讯云](https://qingyan.cc/)，GitHub Pages 按文章选择性同步。
 
 ## 具身智能学习专题
 
@@ -32,7 +32,7 @@
 
 专题支持标题、摘要与标签关键词搜索；不依赖 JavaScript 也能查看完整文章列表。首批内容于 2026-10-27 整理自 2026-09-18 的实验记录，明确标注了历史背景与验证边界。
 
-腾讯云镜像部署说明见 `deploy/README.md`。镜像只部署 GitHub Pages 生成的公开站点，不能上传整个工作目录（其中含本地私有原稿与凭据目录）。
+主站部署说明见 `deploy/tencent-writer/README.md`。腾讯云独立构建，请勿上传整个工作目录或以 GitHub Pages 产物覆盖主站。
 
 ## 写一篇新文章
 
@@ -65,14 +65,14 @@ visibility: private
 
 在正文工具栏点 Markdown，再点「打开高级 Markdown 编辑器」。写回正文（Ctrl+S）后，仍需在后台保存文章。本机图片用原有富文本工具上传。公式和图表使用语言为 `math` 和 `mermaid` 的围栏代码块。预览禁用原始 HTML，发布以 Jekyll 渲染为准。
 
-也可先在 [独立写作页](https://www.dage.life/write/) 起草。每个浏览器、每个域名共用一份本机草稿，避免多标签同时编辑。在共享电脑上用完请清空。点「复制并去后台」后登录，粘贴到正文的 Markdown 模式。腾讯云站点仍需部署对应的 Tencent mirror 构建。
+腾讯云博客使用 [qingyan.cc](https://qingyan.cc/)，www.qingyan.cc 会永久跳转到主域名并保留路径和查询参数。通过[写作入口](https://qingyan.cc/write/)进入 nlearn.net 编辑器，登录后可保存草稿或发布。浏览器本机草稿按来源隔离，变更域名不会自动迁移旧域名的本机草稿。
 
 编辑器源码在 `cms-customization/studio`，在仓库根目录执行 `rtk proxy npm ci --prefix cms-customization/studio` 和 `rtk proxy node cms-customization/studio/build.mjs` 生成 `write/dist`。
 
 1. 新建文章默认“未上架 · 私有”，点击保存后保存在私有仓库。
 2. 在文章列表点击“编辑”继续完善，保存不会改变上架状态。
 3. 私有文章上架后，在后台列表点“阅读”。其他人无法通过公开网站或公开仓库访问。
-4. 想对外公开时，点击“设为公开”并上架；同步及 GitHub Pages 构建成功后上线。
+4. 设为公开并上架后，文章在腾讯云按栏目权限提供阅读。需要在 GitHub Pages 公开时，登录腾讯云写作后台，在「发布管理」中逐篇开启同步。
 5. 点击“下架”或“设为私有”会在同步完成后撤下公开副本，原稿保留。
 6. 已上架且公开的文章编辑保存会更新网站。状态反映保存设置，可点击“查看同步结果”检查是否成功；网站更新还需等待 Pages 构建。
 

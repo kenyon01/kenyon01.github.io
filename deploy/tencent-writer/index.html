@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>阿岩手记 · 写作与发布</title>
+<link rel="stylesheet" href="/write/dist/editor.css">
+<link rel="stylesheet" href="/write/dist/katex.min.css">
+<link rel="stylesheet" href="/write/studio.css">
+<link rel="stylesheet" href="/write/owner.css">
+</head>
+<body>
+<header>
+<strong>Q<span>.</span> 写作</strong>
+<button id="library">草稿箱</button>
+<button id="manage">发布管理</button>
+<button id="access">栏目权限</button>
+<button id="toggle" aria-expanded="true">文章信息</button>
+<select id="outline" aria-label="跳转到标题"><option>大纲</option></select>
+<div id="modes"><button data-mode="edit">源码</button><button data-mode="both">分栏</button><button data-mode="read">预览</button></div>
+<button id="theme" title="切换明暗" aria-label="切换明暗">◐</button>
+<button id="account">登录</button>
+<button id="save">保存草稿</button>
+<button id="publish">发布</button>
+</header>
+<div id="proof-options"><form autocomplete="off">
+<input name="headline" placeholder="文章标题" aria-label="文章标题" maxlength="180">
+<select name="topic" aria-label="栏目"><option value="">登录后选择栏目</option></select>
+<select name="chapter" aria-label="章节"><option value="">章节（可选）</option></select>
+<input name="deck" placeholder="摘要 · 用一两句话介绍这篇文章" aria-label="摘要" maxlength="1000">
+<input type="hidden" name="section">
+</form></div>
+<nav aria-label="Markdown 工具栏"></nav>
+<main><section id="source"></section><article></article></main>
+<footer><span id="count"></span><span role="status"></span><button id="reset">新建文章</button></footer>
+<div id="cloud" role="status" aria-live="polite">未登录 · 仅保存到本机</div>
+<input hidden type="file" accept=".md,.markdown,.txt">
+<dialog id="login"><form>
+<h2>站主登录</h2>
+<p>登录后可读取私有原稿库中的栏目和草稿。请在个人设备使用。</p>
+<input autocomplete="username" name="username" value="kenyon01" hidden>
+<label>站主口令<input type="password" name="password" required autocomplete="current-password" minlength="6" maxlength="128" placeholder="至少 6 位"></label>
+<p role="alert"></p>
+<button type="button" class="close">取消</button><button class="primary">登录</button>
+</form></dialog>
+<dialog id="drafts"><button class="close" aria-label="关闭">×</button><h2>云端草稿</h2><div></div></dialog>
+<dialog id="distribution" aria-labelledby="distribution-title">
+<button class="close" aria-label="关闭">×</button>
+<h2 id="distribution-title">发布管理</h2>
+<p>新文章默认仅发布到腾讯云。开启同步后，文章和后续更新将公开在 GitHub Pages，栏目密码仅适用于腾讯云。</p>
+<div class="filters"><input type="search" placeholder="搜索标题或栏目" aria-label="搜索标题或栏目">
+<select aria-label="筛选同步设置"><option value="">全部文章</option><option value="off">仅腾讯云</option><option value="on">已开启同步</option></select></div>
+<p role="status" aria-live="polite"></p>
+<div class="articles"></div>
+</dialog>
+<dialog id="locks">
+<button class="close" aria-label="关闭">×</button><h2>栏目阅读权限</h2>
+<p>仅限制腾讯云博客。GitHub、历史副本及外部视频和报告仍可能公开。栏目名称保留在导航中。</p>
+<form>
+<label>选择栏目<select name="category" required></select></label>
+<p id="policy"></p>
+<label>阅读密码<input name="pass" type="password" minlength="6" maxlength="128" placeholder="至少 6 位，不能使用站主口令" autocomplete="new-password" required></label>
+<label>确认密码<input name="again" type="password" minlength="6" maxlength="128" autocomplete="new-password" required></label>
+<p role="alert"></p>
+<button class="primary" id="protect">上锁</button>
+<button type="button" id="release">取消上锁</button>
+<a id="visit" target="_blank" rel="noopener noreferrer">打开阅读页 ↗</a>
+</form>
+</dialog>
+<script src="/write/preview.js"></script>
+<script src="/write/owner.js"></script>
+<script type="module" src="/write/dist/editor.js"></script>
+</body></html>

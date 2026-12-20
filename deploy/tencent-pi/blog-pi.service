@@ -1,0 +1,20 @@
+[Unit]
+Description=Pi assistant for Qingyan blog
+After=network-online.target
+[Service]
+DynamicUser=yes
+WorkingDirectory=/opt/blog-pi
+LoadCredential=deepseek.key:/etc/blog-pi/deepseek.key
+StateDirectory=blog-pi
+StateDirectoryMode=0700
+ExecStart=/usr/bin/node server.mjs
+Restart=on-failure
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+PrivateDevices=yes
+MemoryMax=384M
+TasksMax=48
+[Install]
+WantedBy=multi-user.target

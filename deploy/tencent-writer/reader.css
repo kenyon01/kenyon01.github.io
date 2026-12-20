@@ -1,0 +1,14 @@
+.folio .knowledge-shell {min-height:70vh;--site-header-height:0px}
+.folio [hidden] {display:none}
+.folio form {max-width:390px;margin:10vh auto 24px;font:16px/1.8 var(--print)}
+.folio form p,.folio [role=status] {color:var(--red);font-size:14px}
+.folio [role=status] {text-align:center}
+.folio form input,.folio form button {display:block;font:inherit;width:100%;padding:10px 14px;margin:10px 0;border:1px solid var(--rule);background:var(--stock)}
+.folio form button {cursor:pointer;background:var(--red);color:white}
+.folio .running-head {min-height:60px}
+#list {max-width:780px;margin:40px auto;font-family:var(--print)}
+#list button {display:block;width:100%;border:none;background:none;cursor:pointer;border-bottom:1px solid var(--rule);color:inherit;text-align:left;padding:16px 0;font:600 20px/1.6 var(--print)}
+#list button:hover {color:var(--red)}
+#list small {display:block;color:var(--muted);font:14px/2 var(--print)}
+.folio .knowledge-main .post-header {display:block}
+.folio .post-content img {max-width:100%}

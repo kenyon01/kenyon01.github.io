@@ -1,0 +1,47 @@
+<svg viewBox="0 0 320 285" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="2" cy="2" r="1.3" fill="#221e18"/></pattern>
+<pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 16V0H16" fill="none" stroke="#8a7551" stroke-width=".6"/></pattern>
+<linearGradient id="light" x2=".8" y2="1"><stop stop-color="white" stop-opacity="0"/><stop offset=".48" stop-color="white" stop-opacity=".12"/><stop offset="1" stop-color="white"/></linearGradient>
+<mask id="shade"><rect width="320" height="285" fill="url(#light)"/></mask>
+</defs>
+<rect x="15" y="15" width="288" height="240" fill="url(#grid)" opacity=".66"/>
+<g stroke="#25251e" fill="none" stroke-width="1.1">
+<path d="M7 15h16m-8 -8v16M295 15h16m-8 -8v16M7 255h16m-8 -8v16M295 255h16m-8 -8v16"/>
+<circle cx="160" cy="133" r="113" stroke-dasharray="2 4" stroke-width=".7"/>
+<path d="M16 187L301 65M160 2v264" stroke-width=".5"/>
+</g>
+<circle cx="195" cy="93" r="70" fill="#d84a25"/>
+<circle cx="195" cy="93" r="70" mask="url(#shade)" fill="url(#dots)"/>
+<g transform="translate(5 5)" stroke="#24241d" stroke-width="1.05" fill="none">
+<path d="M10 158 Q74 73 143 147 T300 120"/>
+<path d="M10 161.15 Q74 76 143 150 T300 123"/>
+<path d="M10 164.3 Q74 79 143 153 T300 126"/>
+<path d="M10 167.45 Q74 82 143 156 T300 129"/>
+<path d="M10 170.6 Q74 85 143 159 T300 132"/>
+<path d="M10 173.75 Q74 88 143 162 T300 135"/>
+<path d="M10 176.9 Q74 91 143 165 T300 138"/>
+<path d="M10 180.05 Q74 94 143 168 T300 141"/>
+<path d="M10 183.2 Q74 97 143 171 T300 144"/>
+<path d="M10 186.35 Q74 100 143 174 T300 147"/>
+<path d="M10 189.5 Q74 103 143 177 T300 150"/>
+<path d="M10 192.65 Q74 106 143 180 T300 153"/>
+<path d="M10 195.8 Q74 109 143 183 T300 156"/>
+<path d="M10 198.95 Q74 112 143 186 T300 159"/>
+<path d="M10 202.1 Q74 115 143 189 T300 162"/>
+<path d="M10 205.25 Q74 118 143 192 T300 165"/>
+<path d="M10 208.4 Q74 121 143 195 T300 168"/>
+<path d="M10 211.55 Q74 124 143 198 T300 171"/>
+<path d="M10 214.7 Q74 127 143 201 T300 174"/>
+<path d="M10 217.85 Q74 130 143 204 T300 177"/>
+<path d="M10 221 Q74 133 143 207 T300 180"/>
+<path d="M10 224.14999999999998 Q74 136 143 210 T300 183"/>
+<path d="M10 227.3 Q74 139 143 213 T300 186"/>
+<path d="M10 230.45 Q74 142 143 216 T300 189"/>
+<path d="M10 233.6 Q74 145 143 219 T300 192"/>
+<path d="M10 236.75 Q74 148 143 222 T300 195"/>
+<path d="M10 239.89999999999998 Q74 151 143 225 T300 198"/>
+<path d="M10 243.05 Q74 154 143 228 T300 201"/>
+<path d="M10 246.2 Q74 157 143 231 T300 204"/>
+</g>
+<g fill="#26251e" font-family="Georgia,serif" font-size="10" letter-spacing="2"><text y="279" x="160" text-anchor="middle">FIG. 02   /   MOTION</text></g></svg>
