@@ -3,7 +3,7 @@ layout: post
 title: 第 1 问｜LLM 的模型精度是什么？为什么有 FP16、INT8 和 INT4？
 description: 用一个权重的量化例子看懂 FP16 的半精度含义，以及 INT8、INT4 如何压缩模型权重。
 date: 2026-12-08
-topic: llm
+topic: post-training
 chapter: llm-thousand-questions
 chapter_order: 1
 tags:

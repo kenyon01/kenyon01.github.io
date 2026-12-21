@@ -1,14 +1,21 @@
 ---
 layout: post
-title: 'Agentic RL 90 天学习计划：从手算梯度到训练工具智能体'
-description: '每天 4 小时，动手实现 PPO 和 GRPO，用对照实验检验按错误率调整训练数据配比是否有效。附每日任务、每周自测和七次验收。'
+title: Agentic RL 90 天学习计划：从手算梯度到训练工具智能体
+description: 每天 4 小时，动手实现 PPO 和 GRPO，用对照实验检验按错误率调整训练数据配比是否有效。附每日任务、每周自测和七次验收。
 date: 2026-12-18
 topic: post-training
+chapter: agentic-90-days
 chapter_order: 10
-tags: [Agentic RL, 强化学习, 模型后训练, GRPO]
+tags:
+- Agentic RL
+- 强化学习
+- 模型后训练
+- GRPO
 reading_time: 18
 visibility: public
 published: true
+chapter_path:
+- Agentic 90天学习计划
 ---
 
 假设一个计算器智能体已经很会做单步题，却总在第二次调用工具时传错参数。给它多练一些多步题，能提高整体成功率吗？如果训练预算固定，少练的题型又会退步多少？

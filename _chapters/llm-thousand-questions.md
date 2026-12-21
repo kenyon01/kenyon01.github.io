@@ -1,7 +1,7 @@
 ---
 chapter_key: llm-thousand-questions
 title: 大模型一千问
-topic: llm
+topic: post-training
 parent: ''
 order: 10
 ancestors:

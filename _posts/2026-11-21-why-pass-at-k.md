@@ -1,14 +1,20 @@
 ---
 layout: post
-title: "为什么 pass@k 的公式里有 k 次方？"
-description: "从同一道题连续三次答错的概率，推导独立采样时至少答对一次的概率。"
+title: 为什么 pass@k 的公式里有 k 次方？
+description: 从同一道题连续三次答错的概率，推导独立采样时至少答对一次的概率。
 date: 2026-11-21
 topic: post-training
+chapter: llm-thousand-questions
 chapter_order: 10
-tags: [模型后训练, 模型评测, 概率]
+tags:
+- 模型后训练
+- 模型评测
+- 概率
 reading_time: 2
 visibility: public
 published: true
+chapter_path:
+- 大模型一千问
 ---
 
 做后训练评测时，可以让模型对同一道题独立生成 3 个答案。假如前两个都错了，第三个答对了，这道题在 pass@3 下就算通过。三个答案全对，也只算通过一次。**pass@k 关心的是，给同一道题 k 次机会，至少有一次答对的概率有多大。**
