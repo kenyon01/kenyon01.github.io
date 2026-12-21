@@ -5,7 +5,7 @@ description: 用一道库存盘点题串起语言建模、继续预训练、监�
 date: 2026-11-21
 topic: post-training
 chapter: llm-thousand-questions
-chapter_order: 5
+chapter_order: 6
 tags:
 - 模型后训练
 - 预训练
